@@ -531,8 +531,8 @@ async function startServer() {
     console.log(`  🌐  http://localhost:${PORT}`);
     console.log(`  🚀  https://pro-bul-server-production.up.railway.app`);
     console.log('');
-    if (!MAIL_USER || !MAIL_PASS)
-      console.warn('  ⚠️   UYARI: .env dosyasında MAIL_USER ve MAIL_PASS boş!\n');
+    if (!RESEND_KEY)
+      console.warn('  ⚠️   UYARI: RESEND_KEY boş! E-posta gönderilemez.\n');
   });
 
   // Temiz kapanış
